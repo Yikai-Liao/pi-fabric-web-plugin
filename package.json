@@ -1,15 +1,49 @@
 {
   "name": "pi-fabric-web-plugin",
-  "version": "0.1.0",
-  "description": "PI WEB adapter for pi-fabric.",
+  "version": "0.2.0",
+  "description": "Pi Web control plane and companion extension wrapper for pi-fabric 0.44.6.",
   "license": "MIT",
   "type": "module",
+  "keywords": [
+    "pi-package",
+    "pi-extension",
+    "pi-web",
+    "pi-fabric"
+  ],
+  "engines": {
+    "node": ">=24"
+  },
+  "files": [
+    "extension.js",
+    "pi-web-plugin.js",
+    "pi-web-private-api.js",
+    "README.md"
+  ],
+  "pi": {
+    "extensions": [
+      "./extension.js"
+    ]
+  },
   "piWeb": {
     "plugins": [
-      { "id": "pi-fabric", "module": "pi-web-plugin.js" }
+      {
+        "id": "pi-fabric",
+        "module": "pi-web-plugin.js",
+        "machineSpecific": true
+      }
     ]
   },
   "scripts": {
-    "check": "node check.mjs"
+    "test": "node --test check.mjs",
+    "check": "node --test check.mjs"
+  },
+  "dependencies": {
+    "pi-fabric": "0.44.6"
+  },
+  "devDependencies": {
+    "@earendil-works/pi-coding-agent": "0.84.1"
+  },
+  "peerDependencies": {
+    "@earendil-works/pi-coding-agent": "*"
   }
 }
