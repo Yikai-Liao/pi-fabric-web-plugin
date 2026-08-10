@@ -1,6 +1,6 @@
 # Pi Fabric Web Plugin
 
-A small [PI WEB](https://pi-web.dev/plugins) adapter for [`pi-fabric`](https://github.com/Yikai-Liao/pi-fabric).
+A small [PI WEB](https://pi-web.dev/plugins) adapter for [`pi-fabric`](https://github.com/monotykamary/pi-fabric).
 
 Pi Fabric is a Pi **extension**. Its `fabric_exec` tool and `/fabric` command continue to run in the Pi session daemon; this browser plugin adds a **Fabric** workspace panel and action-palette shortcuts that insert `/fabric` commands into the web prompt. PI WEB's stable plugin API exposes prompt editing, not prompt submission; after insertion, send the prompt normally.
 
